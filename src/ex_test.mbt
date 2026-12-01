@@ -106,7 +106,7 @@ test "calculator" {
   let expr : @simple_parserc.Parser[Int32] = expr
   inspect(expr.run(input), content="9")
   inspect(expr.run(@simple_parserc.Input::new("3*3+4*4")), content="25")
-  let buf = StringBuilder(size_hint=100_000 * 5)
+  let buf = StringBuilder(capacity=100_000 * 5)
   buf.write_char('1')
   for _ in 0..<100_000 {
     buf.write_char('+')

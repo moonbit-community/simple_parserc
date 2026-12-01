@@ -71,7 +71,7 @@ impl Show for Tm with fn output(self, logger) {
 
 ///|
 let parser : @simple_parserc.Parser[Raw] = {
-  let buffer = StringBuilder(size_hint=40)
+  let buffer = StringBuilder(capacity=40)
   let name = (@simple_parserc.digit | @simple_parserc.alphabetic)
     .many_each(fn(x) { buffer.write_char(x) })
     .map(fn(_) {

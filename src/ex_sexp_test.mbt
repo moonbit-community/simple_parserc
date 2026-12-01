@@ -23,7 +23,7 @@ impl Show for Sexp with fn output(self, logger) {
 
 ///|
 test "sexp" {
-  let buffer = StringBuilder(size_hint=40)
+  let buffer = StringBuilder(capacity=40)
   let atom = (@simple_parserc.digit |
     @simple_parserc.alphabetic |
     @simple_parserc.one_of("+-*/"))
