@@ -1,8 +1,9 @@
 ///|
+#derive(Eq, Compare)
 pub(all) struct SourcePos {
   row : Int32
   col : Int32
-} derive(Eq, Compare)
+}
 
 ///|
 pub impl Show for SourcePos with fn output(self, logger) {

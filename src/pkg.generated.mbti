@@ -103,10 +103,11 @@ pub fn[A] Parser::square_bracket(Self[A]) -> Self[A]
 pub fn Parser::string(String) -> Self[String]
 pub impl[A] BitOr for Parser[A]
 
+#derive(Compare, Eq)
 pub(all) struct SourcePos {
   row : Int32
   col : Int32
-} derive(Compare, Eq)
+}
 pub fn SourcePos::compare(Self, Self) -> Int32
 pub fn SourcePos::equal(Self, Self) -> Bool
 pub fn SourcePos::not_equal(Self, Self) -> Bool
